@@ -31,3 +31,4 @@ if st.button("送信") and user_input:
     with st.spinner("AIが回答中..."):
         response = get_llm_response(user_input, expert_type)
     st.markdown("#### 回答")
+    st.write(response)  # ← AIの回答を画面に表示
